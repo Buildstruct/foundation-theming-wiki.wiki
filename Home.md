@@ -1,4 +1,4 @@
-Hello, the purpose of this wiki is to showcase the syntax that is provided within Buildstruct in order to create your own custom UI themes that are applied over the entire UI, or just some parts of it if you prefer.
+Welcome, the purpose of this wiki is to showcase (almost) all of the possibilities with the custom theme system present in Buildstruct "Foundation". This allows users to create their own custom themes that are applied across the entire interface if they so choose, and share it with other users.
 
 **⚠️ All custom themes automatically are based off of the "Original" theme.** Any unused panel modifications will result in the original theme taking its place so it doesn't fail to load. There is a variable in order to change this, though.
 
