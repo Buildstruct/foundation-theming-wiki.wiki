@@ -1,0 +1,1 @@
+A majority of elements within the new theming system support effects, these allow you to modify position and size of a element with something fun.
