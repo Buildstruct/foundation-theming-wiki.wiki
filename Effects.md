@@ -13,3 +13,12 @@ This effect will affect the position of an element, specifically the X axis (lef
 * `shake: speed: <integer>` This will control the speed or frequency of a full cycle from down to left to back to the right. Higher is faster
 * `shake: strength: <integer>` This will control how far the shake goes, it also does affect speed since no matter the strength, a full cycle is the same duration.
 * `shake: offset: <integer>` Offset's the timer used for when the animation started, useful when you want two elements to not shake together.
+
+## effects.spin
+This effect will affect the rotation of an element.
+* `spin: speed: <integer>` This will control the speed or frequency of a full cycle of a spin. Higher is faster.
+* `spin: offset: <integer>` Offset's the timer used for when the animation started, useful when you want two elements to not spin together.
+* `spin: max: <integer>` The maximum value in degrees the spin will achieve (e.g. 90 = turns 90 degrees)
+* `spin: start: <integer>` The starting rotation in degrees that the spin will start on
+* `spin: reverse: <boolean>` Makes the spin go back and forth, rather than cutting immediately at the end
+* `spin: flip: <boolean>` Makes the spin go the opposite direction
