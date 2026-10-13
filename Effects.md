@@ -13,6 +13,7 @@ This effect will affect the position of an element, specifically the X axis (lef
 * `shake: speed: <integer>` This will control the speed or frequency of a full cycle from down to left to back to the right. Higher is faster
 * `shake: strength: <integer>` This will control how far the shake goes, it also does affect speed since no matter the strength, a full cycle is the same duration.
 * `shake: offset: <integer>` Offset's the timer used for when the animation started, useful when you want two elements to not shake together.
+* `shake: axis: <string: (x, y, or both)>` Sets the axis on which the shake will take place. If you set it to 'x' (or anything other than y), it will shake horizontally. If you set it to 'y', it will only shake up and down (Differ from bounce, as shake does not stop and go back up, it will smoothly go up, down, up. instead of well, bouncing.) If you set it to 'both', it will rotate in a circle depending on the strength of the shake.
 
 ## effects.spin
 This effect will affect the rotation of an element.
