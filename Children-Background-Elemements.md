@@ -1,3 +1,4 @@
+> ⚠️ WARNING: Children and Background elements do **NOT** derive automatically from your theme or fallback. This means a missing variable can cause errors with your theme!
 You are able to have custom elements in predefined ones, such as a custom background to nametags, or if you want you can have just lines all over your menu. **You can only have a stack of 8. This means you cannot have something like the following:**
 ```yaml
 nametags:
