@@ -2,7 +2,7 @@ A majority of elements within the new theming system support effects, these allo
 Example:
 `nametags: name: effects:`
 
-> DISCLAIMER: Due to the way Garry's Mod handles its rendering, adding certain effects such as spin can cause an element to clip outside of its "clipping rect", meaning it may be able to show outside of a window. There is no *easy and performative* way around this., but it shouldn't be THAT much of an issue.
+> DISCLAIMER: Due to the way Garry's Mod handles its rendering, adding certain effects such as spin can cause an element to clip outside of its "clipping rect", meaning it may be able to show outside of a window. There is no *easy and performative* way around this. It's not typically that big of an issue, but is most prominent when a window is in an animation state.
 
 ## effects.bounce
 This effect will affect the position of an element, specifically the Y axis (up and down). effects.bounce supports three variables
